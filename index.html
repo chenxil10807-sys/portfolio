@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chen’s portfolio of product, furniture, and interface design.">
+  <title>chen — Design Portfolio</title>
+  <link rel="stylesheet" href="preview.css">
+  <script defer src="preview.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a href="#top" aria-label="Chen, home">chen.</a>
+    <a href="#work">Work</a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-stage" aria-hidden="true">
+        <img class="hero-seed" src="assets/leaf-shaped-pen-1.png" alt="">
+      </div>
+      <div class="hero-copy">
+        <h1 id="name">chen</h1>
+        <p>I design products and interfaces, bringing ideas to life through simple forms, tactile details, and thoughtful interactions.</p>
+      </div>
+      <a class="work-link" href="#work">Selected Work <span aria-hidden="true">↓</span></a>
+    </section>
+    <section class="scroll-gallery" aria-label="Project image sequence">
+      <div class="scroll-gallery-stage" aria-hidden="true"></div>
+    </section>
+    <section class="work" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected Work</h2>
+      <div class="project-showcase" aria-label="Project showcase">
+      <div class="masonry project-slides" id="project-slides">
+        <a class="tile pen" href="leaf-shaped-pen.html"><img src="assets/leaf-shaped-pen-1.png" alt="Green and orange leaf-shaped pens"><span>Leaf-Shaped Pen</span></a>
+        <a class="tile robot" href="companion-robot.html"><img src="assets/companion-robot-1.png" alt="Cream-colored companion robot" loading="lazy"><span>Companion Robot for Children</span></a>
+        <a class="tile lamp" href="apple-shaped-lamp.html"><img src="assets/apple-shaped-lamp-1.png" alt="Red apple-shaped lamp" loading="lazy"><span>Apple-Shaped Lamp</span></a>
+        <a class="tile bin" href="foldable-trash-can.html"><img src="assets/foldable-trash-can-1.png" alt="Orange bin in its open and folded states" loading="lazy"><span>Portable Foldable Trash Can</span></a>
+        <a class="tile chair" href="chair.html"><img src="assets/chair-1.png" alt="Wooden seat on two cream loop supports" loading="lazy"><span>Chair</span></a>
+      </div>
+      <div class="showcase-controls" hidden>
+        <button type="button" data-slide-prev aria-label="Previous project" aria-controls="project-slides">←</button>
+        <div class="showcase-progress">
+          <output aria-live="polite" class="slide-count"></output>
+          <div class="slide-picker" aria-label="Choose a project"></div>
+        </div>
+        <button type="button" data-slide-next aria-label="Next project" aria-controls="project-slides">→</button>
+      </div>
+      </div>
+    </section>
+  </main>
+  <footer><span>chen / Design Portfolio</span><a href="#top">Back to Top</a></footer>
+</body>
+</html>
